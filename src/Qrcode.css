@@ -1,0 +1,44 @@
+*{
+    background-color: rgb(93, 77, 119);
+}
+.main-container{
+    text-align: center;
+    margin-top:50px;
+   
+}
+.sub-container .url{
+   margin:34px;
+   font-size: large;
+   font-weight: 100;
+
+}
+.sub-container #urlid{
+    margin:20px;
+    font-size: large;
+    font-weight: 100;
+    border-radius: 5px;
+    border:4px solid black;
+    
+ }
+.sub-container .size{
+    margin:34px;
+    font-size: large;
+    font-weight: 100;
+    
+ }
+ .sub-container #generate{
+    margin: 5px;
+    background-color: rgb(42, 102, 102);
+ }
+ .sub-container #download{
+    margin: 5px;
+    background-color: rgb(80, 138, 80);
+ }
+ .sub-container #download:hover{
+    margin: 5px;
+    background-color: rgb(22, 230, 22);
+ }
+ .sub-container #generate:hover{
+    background-color: rgb(16, 238, 238);
+
+ }
